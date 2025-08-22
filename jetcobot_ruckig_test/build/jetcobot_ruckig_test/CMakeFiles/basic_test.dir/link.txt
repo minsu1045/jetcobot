@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/basic_test.dir/src/basic_test.cpp.o -o basic_test  -Wl,-rpath,/opt/ros/jazzy/lib/aarch64-linux-gnu: /opt/ros/jazzy/lib/aarch64-linux-gnu/libruckig.so 

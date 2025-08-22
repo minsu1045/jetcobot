@@ -1,0 +1,61 @@
+[1.388s] Invoking command in '/home/jetcobot/ros2_ws/src/jetcobot_driver': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jetcobot/ros2_ws/src/jetcobot_driver/build/jetcobot_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/jetcobot_driver build --build-base /home/jetcobot/ros2_ws/src/jetcobot_driver/build/jetcobot_driver/build install --record /home/jetcobot/ros2_ws/src/jetcobot_driver/build/jetcobot_driver/install.log --single-version-externally-managed install_data
+[1.833s] running egg_info
+[1.833s] creating build/jetcobot_driver/jetcobot_driver.egg-info
+[1.867s] writing build/jetcobot_driver/jetcobot_driver.egg-info/PKG-INFO
+[1.867s] writing dependency_links to build/jetcobot_driver/jetcobot_driver.egg-info/dependency_links.txt
+[1.867s] writing entry points to build/jetcobot_driver/jetcobot_driver.egg-info/entry_points.txt
+[1.868s] writing requirements to build/jetcobot_driver/jetcobot_driver.egg-info/requires.txt
+[1.868s] writing top-level names to build/jetcobot_driver/jetcobot_driver.egg-info/top_level.txt
+[1.868s] writing manifest file 'build/jetcobot_driver/jetcobot_driver.egg-info/SOURCES.txt'
+[1.938s] reading manifest file 'build/jetcobot_driver/jetcobot_driver.egg-info/SOURCES.txt'
+[1.938s] adding license file 'LICENSE'
+[1.939s] writing manifest file 'build/jetcobot_driver/jetcobot_driver.egg-info/SOURCES.txt'
+[1.939s] running build
+[1.939s] running build_py
+[1.939s] creating /home/jetcobot/ros2_ws/src/jetcobot_driver/build/jetcobot_driver/build
+[1.940s] creating /home/jetcobot/ros2_ws/src/jetcobot_driver/build/jetcobot_driver/build/lib
+[1.940s] creating /home/jetcobot/ros2_ws/src/jetcobot_driver/build/jetcobot_driver/build/lib/jetcobot_driver
+[1.940s] copying jetcobot_driver/__init__.py -> /home/jetcobot/ros2_ws/src/jetcobot_driver/build/jetcobot_driver/build/lib/jetcobot_driver
+[1.940s] running install
+[1.950s] running install_lib
+[1.984s] creating /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/lib/python3.12/site-packages/jetcobot_driver
+[1.984s] copying /home/jetcobot/ros2_ws/src/jetcobot_driver/build/jetcobot_driver/build/lib/jetcobot_driver/__init__.py -> /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/lib/python3.12/site-packages/jetcobot_driver
+[1.985s] byte-compiling /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/lib/python3.12/site-packages/jetcobot_driver/__init__.py to __init__.cpython-312.pyc
+[1.986s] running install_data
+[1.986s] creating /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/ament_index
+[1.986s] creating /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/ament_index/resource_index
+[1.986s] creating /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/ament_index/resource_index/packages
+[1.986s] copying resource/jetcobot_driver -> /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/ament_index/resource_index/packages
+[1.986s] copying package.xml -> /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/jetcobot_driver
+[1.986s] creating /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/jetcobot_driver/launch
+[1.986s] copying launch/test_camera_flange.launch.py -> /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/jetcobot_driver/launch
+[1.987s] copying launch/test_camera_flange_pump.launch.py -> /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/jetcobot_driver/launch
+[1.987s] copying launch/detect_marker.launch.py -> /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/jetcobot_driver/launch
+[1.987s] copying launch/slider_control_pump.launch.py -> /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/jetcobot_driver/launch
+[1.987s] copying launch/detect_marker_with_topic.launch.py -> /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/jetcobot_driver/launch
+[1.987s] copying launch/teleop_keyboard.launch.py -> /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/jetcobot_driver/launch
+[1.987s] copying launch/test.launch.py -> /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/jetcobot_driver/launch
+[1.987s] copying launch/mycobot_follow.launch.py -> /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/jetcobot_driver/launch
+[1.988s] copying launch/bringup.launch.py -> /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/jetcobot_driver/launch
+[1.988s] copying launch/simple_gui.launch.py -> /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/jetcobot_driver/launch
+[1.988s] copying launch/test_pump.launch.py -> /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/jetcobot_driver/launch
+[1.988s] copying launch/slider_control.launch.py -> /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/jetcobot_driver/launch
+[1.988s] copying launch/slider_control_camera_flange.launch.py -> /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/jetcobot_driver/launch
+[1.988s] creating /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/jetcobot_driver/config
+[1.988s] copying config/mycobot_with_marker.rviz -> /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/jetcobot_driver/config
+[1.989s] copying config/mycobot_pi.rviz -> /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/share/jetcobot_driver/config
+[1.989s] running install_egg_info
+[2.027s] Copying build/jetcobot_driver/jetcobot_driver.egg-info to /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/lib/python3.12/site-packages/jetcobot_driver-0.0.0-py3.12.egg-info
+[2.028s] running install_scripts
+[2.253s] Installing camera_display script to /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/lib/jetcobot_driver
+[2.253s] Installing detect_marker script to /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/lib/jetcobot_driver
+[2.253s] Installing follow_display script to /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/lib/jetcobot_driver
+[2.253s] Installing following_marker script to /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/lib/jetcobot_driver
+[2.253s] Installing listen_real script to /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/lib/jetcobot_driver
+[2.254s] Installing listen_real_of_topic script to /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/lib/jetcobot_driver
+[2.254s] Installing opencv_camera script to /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/lib/jetcobot_driver
+[2.254s] Installing simple_gui script to /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/lib/jetcobot_driver
+[2.254s] Installing slider_control script to /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/lib/jetcobot_driver
+[2.254s] Installing teleop_keyboard script to /home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/lib/jetcobot_driver
+[2.254s] writing list of installed files to '/home/jetcobot/ros2_ws/src/jetcobot_driver/build/jetcobot_driver/install.log'
+[2.334s] Invoked command in '/home/jetcobot/ros2_ws/src/jetcobot_driver' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jetcobot/ros2_ws/src/jetcobot_driver/build/jetcobot_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetcobot/ros2_ws/src/jetcobot_driver/install/jetcobot_driver/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/jetcobot_driver build --build-base /home/jetcobot/ros2_ws/src/jetcobot_driver/build/jetcobot_driver/build install --record /home/jetcobot/ros2_ws/src/jetcobot_driver/build/jetcobot_driver/install.log --single-version-externally-managed install_data

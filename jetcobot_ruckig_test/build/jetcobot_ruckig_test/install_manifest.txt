@@ -1,0 +1,17 @@
+/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/lib/jetcobot_ruckig_test/basic_test
+/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/lib/jetcobot_ruckig_test/ruckig_trajectory_controller
+/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/ament_index/resource_index/package_run_dependencies/jetcobot_ruckig_test
+/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/ament_index/resource_index/parent_prefix_path/jetcobot_ruckig_test
+/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/environment/ament_prefix_path.sh
+/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/environment/ament_prefix_path.dsv
+/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/environment/path.sh
+/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/environment/path.dsv
+/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/local_setup.bash
+/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/local_setup.sh
+/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/local_setup.zsh
+/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/local_setup.dsv
+/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/package.dsv
+/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/ament_index/resource_index/packages/jetcobot_ruckig_test
+/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/cmake/jetcobot_ruckig_testConfig.cmake
+/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/cmake/jetcobot_ruckig_testConfig-version.cmake
+/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/package.xml

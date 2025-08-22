@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<<<<<<< HEAD
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>jetcobot_ruckig_test</name>
+  <version>0.0.0</version>
+  <description>JetCobot Ruckig trajectory generation test package</description>
+  <maintainer email="jetcobot@todo.todo">jetcobot</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>ruckig</depend>
+  <depend>sensor_msgs</depend>
+  <depend>trajectory_msgs</depend>
+  <depend>geometry_msgs</depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+=======
+<package format="3">
+  <name>jetcobot_ruckig_test</name>
+  <version>0.0.1</version>
+  <description>Ruckig smoothing and streaming to pymycobot (Python)</description>
+
+  <maintainer email="you@example.com">you</maintainer>
+  <license>Apache-2.0</license>
+
+  <!-- 빌드툴: ament_python -->
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <!-- 런타임 의존 -->
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>rclpy</exec_depend>
+
+  <!-- ★ colcon이 ament_python으로 인식하도록 명시 -->
+  <export>
+    <build_type>ament_python</build_type>
+>>>>>>> 444b3e5 (jetcobot)
+  </export>
+</package>

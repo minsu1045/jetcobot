@@ -1,0 +1,43 @@
+# ---------- ① controller 목록 ----------
+controller_manager:
+  ros__parameters:
+    update_rate: 10  # ✅ 그대로 유지
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+    gripper_controller:
+      type: position_controllers/GripperActionController
+
+# ---------- ② arm_controller (핵심 수정!) ----------
+arm_controller:
+  ros__parameters:
+    joints: [1_Joint, 2_Joint, 3_Joint, 4_Joint, 5_Joint, 6_Joint]  # ✅ 이름 일치 확인됨
+    command_interfaces: [position]
+    state_interfaces: [position, velocity]
+    open_loop_control: true
+    allow_partial_joints_goal: false
+    
+    # 🔥 이 부분이 핵심 추가!
+    constraints:
+      1_Joint: {trajectory: 0.15, goal: 0.05}  # 3도 허용 오차
+      2_Joint: {trajectory: 0.15, goal: 0.05}
+      3_Joint: {trajectory: 0.15, goal: 0.05}
+      4_Joint: {trajectory: 0.15, goal: 0.05}
+      5_Joint: {trajectory: 0.15, goal: 0.05}
+      6_Joint: {trajectory: 0.15, goal: 0.05}
+      stopped_velocity_tolerance: 0.1
+      goal_time: 8.0  # 🔥 0.0에서 8.0으로 변경 (무한 반복 방지!)
+
+# ---------- ③ gripper_controller ----------
+gripper_controller:
+  ros__parameters:
+    joint: jiazhua_Joint  # ✅ 이름 일치 확인됨
+    command_interfaces: [position]
+    state_interfaces: [position]
+    goal_tolerance: 0.01
+    stall_velocity_threshold: 0.0001
+    stall_timeout: 3.0

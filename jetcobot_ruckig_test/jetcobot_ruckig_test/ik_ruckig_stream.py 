@@ -1,0 +1,219 @@
+#!/usr/bin/env python3
+import math, time
+from typing import List, Dict
+
+import rclpy
+from rclpy.node import Node
+
+from moveit_msgs.srv import GetPositionIK
+from moveit_msgs.msg import PositionIKRequest
+from geometry_msgs.msg import PoseStamped
+from sensor_msgs.msg import JointState
+
+# pymycobot: 네 코드에서는 MyCobot 사용했으니 동일
+from pymycobot.mycobot import MyCobot
+
+# Ruckig
+from ruckig import Ruckig, InputParameter, OutputParameter, Result
+
+
+def deg2rad(xs: List[float]) -> List[float]:
+    return [math.radians(v) for v in xs]
+
+def rad2deg(xs: List[float]) -> List[float]:
+    return [math.degrees(v) for v in xs]
+
+
+class IKtoRuckigNode(Node):
+    """
+    파이프라인:
+      1) 현재 관절값(pymycobot) 읽기
+      2) 목표 PoseStamped로 MoveIt IK 호출 → joint solution (rad)
+      3) Ruckig로 (현재 → 목표) 온라인 스무딩
+      4) 매 스텝을 send_angles(deg, speed)로 스트리밍
+    """
+    def __init__(self,
+                 port="/dev/ttyJETCOBOT",
+                 baudrate=1000000,
+                 group_name="arm_group",
+                 control_dt=0.02,         # 전송·계산 주기(초). 0.02~0.03 권장
+                 speed=40,                 # pymycobot send_angles speed (20~80 권장)
+                 max_vel_deg=60.0,
+                 max_acc_deg=200.0,
+                 max_jerk_deg=2000.0):
+        super().__init__('ik_to_ruckig_node')
+
+        # --- HW 연결 (한 객체만 사용해서 포트 충돌 방지) ---
+        self.mc = MyCobot(port, baudrate)
+        time.sleep(0.3)
+        try:
+            self.mc.power_on()
+        except Exception as e:
+            self.get_logger().warn(f"power_on error: {e}")
+        time.sleep(0.3)
+
+        # --- IK 서비스 클라이언트 ---
+        self.ik_client = self.create_client(GetPositionIK, 'compute_ik')
+        while not self.ik_client.wait_for_service(timeout_sec=1.0):
+            self.get_logger().info('IK service not available, waiting...')
+
+        # --- Ruckig 세팅 ---
+        self.dof = 6
+        self.dt = control_dt
+        self.speed = int(speed)
+
+        self.ruckig = Ruckig(self.dof, self.dt)
+        self.ip = InputParameter(self.dof)
+        self.op = OutputParameter(self.dof)
+
+        # 제한 (라디안 단위)
+        mv = math.radians(max_vel_deg)
+        ma = math.radians(max_acc_deg)
+        mj = math.radians(max_jerk_deg)
+        self.ip.max_velocity     = [mv] * self.dof
+        self.ip.max_acceleration = [ma] * self.dof
+        self.ip.max_jerk         = [mj] * self.dof
+
+        # 조인트 이름 순서(네 IK 결과에 맞춰 필요시 수정)
+        self.joint_order = ['1_Joint', '2_Joint', '3_Joint', '4_Joint', '5_Joint', '6_Joint']
+
+        self.group_name = group_name
+        self.get_logger().info(f"Ready | port={port}, dt={self.dt}, speed={self.speed}")
+
+    # ----------------- pymycobot helpers -----------------
+    def get_current_joint_state(self) -> JointState:
+        angles_deg = self.mc.get_angles()  # degree list
+        if not angles_deg or len(angles_deg) < self.dof:
+            raise RuntimeError("로봇 관절 값을 읽을 수 없습니다.")
+
+        js = JointState()
+        js.name = self.joint_order
+        js.position = deg2rad(angles_deg)
+        return js
+
+    def get_current_coords_m(self):
+        coords_mm = self.mc.get_coords()
+        if not coords_mm or len(coords_mm) < 3:
+            raise RuntimeError("로봇 좌표를 읽을 수 없습니다.")
+        return [c / 1000.0 for c in coords_mm[:3]]
+    # ----------------------------------------------------
+
+    # ----------------- MoveIt IK -----------------
+    def compute_ik(self, target_pose: PoseStamped) -> Dict[str, float]:
+        current_js = self.get_current_joint_state()
+
+        ik_req = PositionIKRequest()
+        ik_req.group_name = self.group_name
+        ik_req.pose_stamped = target_pose
+        ik_req.timeout.sec = 5
+        ik_req.avoid_collisions = True
+        ik_req.robot_state.joint_state = current_js
+
+        req = GetPositionIK.Request()
+        req.ik_request = ik_req
+
+        future = self.ik_client.call_async(req)
+        rclpy.spin_until_future_complete(self, future)
+
+        if not future.result():
+            self.get_logger().error("IK service call failed")
+            return {}
+
+        res = future.result()
+        if res.error_code.val != res.error_code.SUCCESS:
+            self.get_logger().error(f"IK failed: code={res.error_code.val}")
+            return {}
+
+        names = list(res.solution.joint_state.name)
+        values = list(res.solution.joint_state.position)  # rad
+        return dict(zip(names, values))
+    # ---------------------------------------------
+
+    # ------------- Ruckig streaming --------------
+    def stream_to_target_joints(self, target_joints_rad: List[float]):
+        # 현재 상태
+        cur_js = self.get_current_joint_state()
+        self.ip.current_position     = list(cur_js.position)
+        self.ip.current_velocity     = [0.0]*self.dof
+        self.ip.current_acceleration = [0.0]*self.dof
+
+        # 목표 상태
+        self.ip.target_position     = list(target_joints_rad)
+        self.ip.target_velocity     = [0.0]*self.dof
+        self.ip.target_acceleration = [0.0]*self.dof
+
+        self.get_logger().info("Ruckig streaming start")
+        while True:
+            res = self.ruckig.update(self.ip, self.op)
+
+            # 라디안 → 도 변환 후 전송
+            self.mc.send_angles(rad2deg(self.op.new_position), self.speed)
+
+            # 다음 스텝의 시작점으로 갱신
+            self.ip.current_position     = self.op.new_position
+            self.ip.current_velocity     = self.op.new_velocity
+            self.ip.current_acceleration = self.op.new_acceleration
+
+            if res == Result.Finished:
+                self.get_logger().info("Ruckig streaming finished")
+                break
+
+            time.sleep(self.dt)
+        time.sleep(0.2)
+    # ---------------------------------------------
+
+    # ------------- 편의 메서드(카티지안 델타 이동) -------------
+    def move_delta_xyz(self, dx=0.02, dy=0.0, dz=0.02, frame_id="base_link"):
+        cx, cy, cz = self.get_current_coords_m()
+        target_pose = PoseStamped()
+        target_pose.header.frame_id = frame_id
+        target_pose.header.stamp = self.get_clock().now().to_msg()
+        target_pose.pose.position.x = cx + dx
+        target_pose.pose.position.y = cy + dy
+        target_pose.pose.position.z = cz + dz
+        # orientation 고정 (필요 시 바꾸세요)
+        target_pose.pose.orientation.x = 0.0
+        target_pose.pose.orientation.y = 0.0
+        target_pose.pose.orientation.z = 0.0
+        target_pose.pose.orientation.w = 1.0
+
+        sol = self.compute_ik(target_pose)
+        if not sol:
+            self.get_logger().error("IK 솔루션이 없습니다.")
+            return
+
+        # MoveIt이 준 조인트 이름 순서를 우리 MyCobot 순서로 정렬
+        target_rad = []
+        for j in self.joint_order:
+            if j not in sol:
+                raise RuntimeError(f"IK 결과에 {j} 가 없습니다. (joint names: {list(sol.keys())})")
+            target_rad.append(sol[j])
+
+        self.stream_to_target_joints(target_rad)
+    # ------------------------------------------------------
+
+
+def main():
+    rclpy.init()
+
+    node = IKtoRuckigNode(
+        port="/dev/ttyJETCOBOT",   # 필요시 /dev/ttyUSB0 / ACM0 등으로
+        baudrate=1000000,
+        group_name="arm_group",
+        control_dt=0.02,           # 안전 시작값
+        speed=40,                  # 안전 시작값
+        max_vel_deg=60.0,
+        max_acc_deg=200.0,
+        max_jerk_deg=2000.0
+    )
+
+    try:
+        # 예시: 현재 위치에서 X +2cm, Z +2cm
+        node.move_delta_xyz(dx=0.02, dy=0.0, dz=0.02)
+    finally:
+        node.destroy_node()
+        rclpy.shutdown()
+
+
+if __name__ == "__main__":
+    main()

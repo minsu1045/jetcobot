@@ -1,0 +1,47 @@
+# ---------- ① controller 목록 ----------
+controller_manager:
+  ros__parameters:
+    update_rate: 100
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+      name: joint_state_broadcaster 
+
+    arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+    gripper_controller:
+      type: forward_command_controller/ForwardCommandController
+
+
+# ---------- ② arm_controller ----------
+arm_controller:
+  ros__parameters:
+    joints:
+      - 1_Joint
+      - 2_Joint
+      - 3_Joint
+      - 4_Joint
+      - 5_Joint
+      - 6_Joint
+    command_interfaces: [position]
+    state_interfaces:   [position, velocity]
+
+    state_publish_rate:   25.0
+    action_monitor_rate:  10.0
+    constraints:
+      goal_time: 0.5
+      stopped_velocity_tolerance: 0.01
+      1_Joint: {trajectory: 0.1, goal: 0.1}
+      2_Joint: {trajectory: 0.1, goal: 0.1}
+      3_Joint: {trajectory: 0.1, goal: 0.1}
+      4_Joint: {trajectory: 0.1, goal: 0.1}
+      5_Joint: {trajectory: 0.1, goal: 0.1}
+      6_Joint: {trajectory: 0.1, goal: 0.1}
+
+# ---------- ③ gripper_controller ----------
+gripper_controller:
+  ros__parameters:
+    joints:
+      - jiazhua_Joint
+    interface_name: effort

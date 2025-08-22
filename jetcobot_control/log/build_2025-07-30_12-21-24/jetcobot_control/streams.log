@@ -1,0 +1,49 @@
+[1.591s] Invoking command in '/home/jetcobot/ros2_ws/src/jetcobot_control': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jetcobot/ros2_ws/src/jetcobot_control/build/jetcobot_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/jetcobot_control build --build-base /home/jetcobot/ros2_ws/src/jetcobot_control/build/jetcobot_control/build install --record /home/jetcobot/ros2_ws/src/jetcobot_control/build/jetcobot_control/install.log --single-version-externally-managed install_data
+[2.166s] running egg_info
+[2.166s] creating build/jetcobot_control/jetcobot_control.egg-info
+[2.202s] writing build/jetcobot_control/jetcobot_control.egg-info/PKG-INFO
+[2.203s] writing dependency_links to build/jetcobot_control/jetcobot_control.egg-info/dependency_links.txt
+[2.203s] writing entry points to build/jetcobot_control/jetcobot_control.egg-info/entry_points.txt
+[2.204s] writing requirements to build/jetcobot_control/jetcobot_control.egg-info/requires.txt
+[2.204s] writing top-level names to build/jetcobot_control/jetcobot_control.egg-info/top_level.txt
+[2.204s] writing manifest file 'build/jetcobot_control/jetcobot_control.egg-info/SOURCES.txt'
+[2.291s] reading manifest file 'build/jetcobot_control/jetcobot_control.egg-info/SOURCES.txt'
+[2.291s] adding license file 'LICENSE'
+[2.292s] writing manifest file 'build/jetcobot_control/jetcobot_control.egg-info/SOURCES.txt'
+[2.292s] running build
+[2.292s] running build_py
+[2.292s] creating /home/jetcobot/ros2_ws/src/jetcobot_control/build/jetcobot_control/build
+[2.293s] creating /home/jetcobot/ros2_ws/src/jetcobot_control/build/jetcobot_control/build/lib
+[2.293s] creating /home/jetcobot/ros2_ws/src/jetcobot_control/build/jetcobot_control/build/lib/jetcobot_control
+[2.293s] copying jetcobot_control/__init__.py -> /home/jetcobot/ros2_ws/src/jetcobot_control/build/jetcobot_control/build/lib/jetcobot_control
+[2.293s] copying jetcobot_control/sync_plan_rdkx5.py -> /home/jetcobot/ros2_ws/src/jetcobot_control/build/jetcobot_control/build/lib/jetcobot_control
+[2.293s] copying jetcobot_control/sync_plan.py -> /home/jetcobot/ros2_ws/src/jetcobot_control/build/jetcobot_control/build/lib/jetcobot_control
+[2.293s] copying jetcobot_control/sync_plan_arduino.py -> /home/jetcobot/ros2_ws/src/jetcobot_control/build/jetcobot_control/build/lib/jetcobot_control
+[2.294s] running install
+[2.304s] running install_lib
+[2.350s] creating /home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/lib/python3.12/site-packages/jetcobot_control
+[2.350s] copying /home/jetcobot/ros2_ws/src/jetcobot_control/build/jetcobot_control/build/lib/jetcobot_control/__init__.py -> /home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/lib/python3.12/site-packages/jetcobot_control
+[2.350s] copying /home/jetcobot/ros2_ws/src/jetcobot_control/build/jetcobot_control/build/lib/jetcobot_control/sync_plan_rdkx5.py -> /home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/lib/python3.12/site-packages/jetcobot_control
+[2.351s] copying /home/jetcobot/ros2_ws/src/jetcobot_control/build/jetcobot_control/build/lib/jetcobot_control/sync_plan.py -> /home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/lib/python3.12/site-packages/jetcobot_control
+[2.351s] copying /home/jetcobot/ros2_ws/src/jetcobot_control/build/jetcobot_control/build/lib/jetcobot_control/sync_plan_arduino.py -> /home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/lib/python3.12/site-packages/jetcobot_control
+[2.352s] byte-compiling /home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/lib/python3.12/site-packages/jetcobot_control/__init__.py to __init__.cpython-312.pyc
+[2.352s] byte-compiling /home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/lib/python3.12/site-packages/jetcobot_control/sync_plan_rdkx5.py to sync_plan_rdkx5.cpython-312.pyc
+[2.352s] byte-compiling /home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/lib/python3.12/site-packages/jetcobot_control/sync_plan.py to sync_plan.cpython-312.pyc
+[2.353s] byte-compiling /home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/lib/python3.12/site-packages/jetcobot_control/sync_plan_arduino.py to sync_plan_arduino.cpython-312.pyc
+[2.353s] running install_data
+[2.353s] creating /home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/share/ament_index
+[2.353s] creating /home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/share/ament_index/resource_index
+[2.353s] creating /home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/share/ament_index/resource_index/packages
+[2.354s] copying resource/jetcobot_control -> /home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/share/ament_index/resource_index/packages
+[2.354s] copying package.xml -> /home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/share/jetcobot_control
+[2.354s] creating /home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/share/jetcobot_control/launch
+[2.354s] creating /home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/share/jetcobot_control/config
+[2.354s] copying config/ros2_controllers.yaml -> /home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/share/jetcobot_control/config
+[2.354s] running install_egg_info
+[2.393s] Copying build/jetcobot_control/jetcobot_control.egg-info to /home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/lib/python3.12/site-packages/jetcobot_control-0.0.0-py3.12.egg-info
+[2.395s] running install_scripts
+[2.663s] Installing sync_plan script to /home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/lib/jetcobot_control
+[2.663s] Installing sync_plan_arduino script to /home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/lib/jetcobot_control
+[2.663s] Installing sync_plan_rdkx5 script to /home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/lib/jetcobot_control
+[2.664s] writing list of installed files to '/home/jetcobot/ros2_ws/src/jetcobot_control/build/jetcobot_control/install.log'
+[2.758s] Invoked command in '/home/jetcobot/ros2_ws/src/jetcobot_control' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jetcobot/ros2_ws/src/jetcobot_control/build/jetcobot_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetcobot/ros2_ws/src/jetcobot_control/install/jetcobot_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/jetcobot_control build --build-base /home/jetcobot/ros2_ws/src/jetcobot_control/build/jetcobot_control/build install --record /home/jetcobot/ros2_ws/src/jetcobot_control/build/jetcobot_control/install.log --single-version-externally-managed install_data

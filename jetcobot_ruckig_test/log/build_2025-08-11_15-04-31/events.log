@@ -1,0 +1,273 @@
+[0.000000] (-) TimerEvent: {}
+[0.000456] (jetcobot_ruckig_test) JobQueued: {'identifier': 'jetcobot_ruckig_test', 'dependencies': OrderedDict()}
+[0.000977] (jetcobot_ruckig_test) JobStarted: {'identifier': 'jetcobot_ruckig_test'}
+[0.028337] (jetcobot_ruckig_test) JobProgress: {'identifier': 'jetcobot_ruckig_test', 'progress': 'cmake'}
+[0.030939] (jetcobot_ruckig_test) Command: {'cmd': ['/usr/bin/cmake', '/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test', '-DCMAKE_INSTALL_PREFIX=/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test'], 'cwd': '/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/build/jetcobot_ruckig_test', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'jetcobot', 'SSH_CLIENT': '192.168.5.18 50958 22', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/jetcobot/ros2_ws/install/jetcobot_hardware/lib:/home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install/robocallee_fms/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/jetcobot', 'OLDPWD': '/home/jetcobot/ros2_ws', 'SSH_TTY': '/dev/pts/2', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1002/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/jetcobot/ros2_ws/install:/home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install:/home/jetcobot/jetcobot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'jetcobot', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '395', 'PATH': '/home/jetcobot/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1002', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '61', 'AMENT_PREFIX_PATH': '/home/jetcobot/ros2_ws/install/jetcobot_hardware:/home/jetcobot/ros2_ws/install/jetcobot_driver:/home/jetcobot/ros2_ws/install/jetcobot_control:/home/jetcobot/ros2_ws/install/jetcobot_description:/home/jetcobot/ros2_ws/install/jetcobot_ruckig_test:/home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install/robocallee_fms:/home/jetcobot/jetcobot_ws/install/jetcobot_ctrl:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/build/jetcobot_ruckig_test', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.5.18 50958 192.168.5.1 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/jetcobot/ros2_ws/install/jetcobot_driver/lib/python3.12/site-packages:/home/jetcobot/ros2_ws/install/jetcobot_control/lib/python3.12/site-packages:/home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install/robocallee_fms/lib/python3.12/site-packages:/home/jetcobot/jetcobot_ws/build/jetcobot_ctrl:/home/jetcobot/jetcobot_ws/install/jetcobot_ctrl/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/jetcobot/ros2_ws/install/jetcobot_hardware:/home/jetcobot/ros2_ws/install/jetcobot_description:/home/jetcobot/ros2_ws/install/jetcobot_ruckig_test:/home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install/robocallee_fms:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/jetcobot/ros2_ws/install/jetcobot_driver:/home/jetcobot/ros2_ws/install/jetcobot_control:/home/jetcobot/jetcobot_ws/install/jetcobot_ctrl:/opt/ros/jazzy'}), 'shell': False}
+[0.099628] (-) TimerEvent: {}
+[0.159966] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.199757] (-) TimerEvent: {}
+[0.283710] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.300059] (-) TimerEvent: {}
+[0.319353] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.400188] (-) TimerEvent: {}
+[0.501683] (-) TimerEvent: {}
+[0.503694] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.517420] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.518364] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.519225] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.535948] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.601791] (-) TimerEvent: {}
+[0.702242] (-) TimerEvent: {}
+[0.741243] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.759793] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.760046] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.760142] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.768323] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.805591] (-) TimerEvent: {}
+[0.905925] (-) TimerEvent: {}
+[1.006475] (-) TimerEvent: {}
+[1.099407] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.106656] (-) TimerEvent: {}
+[1.207455] (-) TimerEvent: {}
+[1.307797] (-) TimerEvent: {}
+[1.373566] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Found rclcpp: 28.1.10 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[1.407899] (-) TimerEvent: {}
+[1.471407] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[1.502943] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[1.507969] (-) TimerEvent: {}
+[1.537976] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.575868] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.608095] (-) TimerEvent: {}
+[1.708416] (-) TimerEvent: {}
+[1.720843] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[1.729187] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.808561] (-) TimerEvent: {}
+[1.904160] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[1.908615] (-) TimerEvent: {}
+[1.938935] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[1.978395] (jetcobot_ruckig_test) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[2.008717] (-) TimerEvent: {}
+[2.106605] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[2.108787] (-) TimerEvent: {}
+[2.196888] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Found trajectory_msgs: 5.3.6 (/opt/ros/jazzy/share/trajectory_msgs/cmake)\n'}
+[2.208870] (-) TimerEvent: {}
+[2.309134] (-) TimerEvent: {}
+[2.382273] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Configuring done (2.3s)\n'}
+[2.403519] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[2.409211] (-) TimerEvent: {}
+[2.410316] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Build files have been written to: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/build/jetcobot_ruckig_test\n'}
+[2.430624] (jetcobot_ruckig_test) CommandEnded: {'returncode': 0}
+[2.431360] (jetcobot_ruckig_test) JobProgress: {'identifier': 'jetcobot_ruckig_test', 'progress': 'build'}
+[2.432069] (jetcobot_ruckig_test) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/build/jetcobot_ruckig_test', '--', '-j4', '-l4'], 'cwd': '/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/build/jetcobot_ruckig_test', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'jetcobot', 'SSH_CLIENT': '192.168.5.18 50958 22', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/jetcobot/ros2_ws/install/jetcobot_hardware/lib:/home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install/robocallee_fms/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/jetcobot', 'OLDPWD': '/home/jetcobot/ros2_ws', 'SSH_TTY': '/dev/pts/2', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1002/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/jetcobot/ros2_ws/install:/home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install:/home/jetcobot/jetcobot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'jetcobot', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '395', 'PATH': '/home/jetcobot/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1002', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '61', 'AMENT_PREFIX_PATH': '/home/jetcobot/ros2_ws/install/jetcobot_hardware:/home/jetcobot/ros2_ws/install/jetcobot_driver:/home/jetcobot/ros2_ws/install/jetcobot_control:/home/jetcobot/ros2_ws/install/jetcobot_description:/home/jetcobot/ros2_ws/install/jetcobot_ruckig_test:/home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install/robocallee_fms:/home/jetcobot/jetcobot_ws/install/jetcobot_ctrl:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/build/jetcobot_ruckig_test', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.5.18 50958 192.168.5.1 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/jetcobot/ros2_ws/install/jetcobot_driver/lib/python3.12/site-packages:/home/jetcobot/ros2_ws/install/jetcobot_control/lib/python3.12/site-packages:/home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install/robocallee_fms/lib/python3.12/site-packages:/home/jetcobot/jetcobot_ws/build/jetcobot_ctrl:/home/jetcobot/jetcobot_ws/install/jetcobot_ctrl/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/jetcobot/ros2_ws/install/jetcobot_hardware:/home/jetcobot/ros2_ws/install/jetcobot_description:/home/jetcobot/ros2_ws/install/jetcobot_ruckig_test:/home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install/robocallee_fms:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/jetcobot/ros2_ws/install/jetcobot_driver:/home/jetcobot/ros2_ws/install/jetcobot_control:/home/jetcobot/jetcobot_ws/install/jetcobot_ctrl:/opt/ros/jazzy'}), 'shell': False}
+[2.509805] (-) TimerEvent: {}
+[2.534994] (jetcobot_ruckig_test) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/ruckig_trajectory_controller.dir/src/ruckig_trajectory_controller.cpp.o\x1b[0m\n'}
+[2.535429] (jetcobot_ruckig_test) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/basic_test.dir/src/basic_test.cpp.o\x1b[0m\n'}
+[2.609957] (-) TimerEvent: {}
+[2.710343] (-) TimerEvent: {}
+[2.810798] (-) TimerEvent: {}
+[2.913703] (-) TimerEvent: {}
+[3.014283] (-) TimerEvent: {}
+[3.114735] (-) TimerEvent: {}
+[3.215125] (-) TimerEvent: {}
+[3.315561] (-) TimerEvent: {}
+[3.415932] (-) TimerEvent: {}
+[3.516307] (-) TimerEvent: {}
+[3.616702] (-) TimerEvent: {}
+[3.717104] (-) TimerEvent: {}
+[3.817558] (-) TimerEvent: {}
+[3.917961] (-) TimerEvent: {}
+[4.018395] (jetcobot_ruckig_test) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable basic_test\x1b[0m\n'}
+[4.018743] (-) TimerEvent: {}
+[4.119080] (-) TimerEvent: {}
+[4.204445] (jetcobot_ruckig_test) StdoutLine: {'line': b'[ 75%] Built target basic_test\n'}
+[4.219173] (-) TimerEvent: {}
+[4.319555] (-) TimerEvent: {}
+[4.419943] (-) TimerEvent: {}
+[4.520300] (-) TimerEvent: {}
+[4.620648] (-) TimerEvent: {}
+[4.721001] (-) TimerEvent: {}
+[4.821345] (-) TimerEvent: {}
+[4.921714] (-) TimerEvent: {}
+[5.022065] (-) TimerEvent: {}
+[5.122445] (-) TimerEvent: {}
+[5.222810] (-) TimerEvent: {}
+[5.323160] (-) TimerEvent: {}
+[5.423510] (-) TimerEvent: {}
+[5.523879] (-) TimerEvent: {}
+[5.624228] (-) TimerEvent: {}
+[5.724608] (-) TimerEvent: {}
+[5.824955] (-) TimerEvent: {}
+[5.925300] (-) TimerEvent: {}
+[6.025655] (-) TimerEvent: {}
+[6.125999] (-) TimerEvent: {}
+[6.226348] (-) TimerEvent: {}
+[6.326729] (-) TimerEvent: {}
+[6.427081] (-) TimerEvent: {}
+[6.527430] (-) TimerEvent: {}
+[6.627798] (-) TimerEvent: {}
+[6.728158] (-) TimerEvent: {}
+[6.828512] (-) TimerEvent: {}
+[6.928877] (-) TimerEvent: {}
+[7.029231] (-) TimerEvent: {}
+[7.129587] (-) TimerEvent: {}
+[7.229936] (-) TimerEvent: {}
+[7.330284] (-) TimerEvent: {}
+[7.430639] (-) TimerEvent: {}
+[7.530990] (-) TimerEvent: {}
+[7.631347] (-) TimerEvent: {}
+[7.731694] (-) TimerEvent: {}
+[7.832031] (-) TimerEvent: {}
+[7.932375] (-) TimerEvent: {}
+[8.032721] (-) TimerEvent: {}
+[8.133070] (-) TimerEvent: {}
+[8.233421] (-) TimerEvent: {}
+[8.333778] (-) TimerEvent: {}
+[8.434123] (-) TimerEvent: {}
+[8.534463] (-) TimerEvent: {}
+[8.634815] (-) TimerEvent: {}
+[8.735153] (-) TimerEvent: {}
+[8.835507] (-) TimerEvent: {}
+[8.935872] (-) TimerEvent: {}
+[9.036209] (-) TimerEvent: {}
+[9.136561] (-) TimerEvent: {}
+[9.236904] (-) TimerEvent: {}
+[9.337283] (-) TimerEvent: {}
+[9.437634] (-) TimerEvent: {}
+[9.537976] (-) TimerEvent: {}
+[9.638302] (-) TimerEvent: {}
+[9.738632] (-) TimerEvent: {}
+[9.838964] (-) TimerEvent: {}
+[9.939341] (-) TimerEvent: {}
+[10.039743] (-) TimerEvent: {}
+[10.140118] (-) TimerEvent: {}
+[10.240532] (-) TimerEvent: {}
+[10.341021] (-) TimerEvent: {}
+[10.441378] (-) TimerEvent: {}
+[10.541761] (-) TimerEvent: {}
+[10.642135] (-) TimerEvent: {}
+[10.742504] (-) TimerEvent: {}
+[10.842878] (-) TimerEvent: {}
+[10.943227] (-) TimerEvent: {}
+[11.043600] (-) TimerEvent: {}
+[11.143993] (-) TimerEvent: {}
+[11.244439] (-) TimerEvent: {}
+[11.344799] (-) TimerEvent: {}
+[11.445161] (-) TimerEvent: {}
+[11.545522] (-) TimerEvent: {}
+[11.645869] (-) TimerEvent: {}
+[11.746205] (-) TimerEvent: {}
+[11.846566] (-) TimerEvent: {}
+[11.946908] (-) TimerEvent: {}
+[12.047251] (-) TimerEvent: {}
+[12.147623] (-) TimerEvent: {}
+[12.247968] (-) TimerEvent: {}
+[12.348312] (-) TimerEvent: {}
+[12.448647] (-) TimerEvent: {}
+[12.548990] (-) TimerEvent: {}
+[12.649338] (-) TimerEvent: {}
+[12.749696] (-) TimerEvent: {}
+[12.850047] (-) TimerEvent: {}
+[12.950393] (-) TimerEvent: {}
+[13.050752] (-) TimerEvent: {}
+[13.151097] (-) TimerEvent: {}
+[13.251447] (-) TimerEvent: {}
+[13.351816] (-) TimerEvent: {}
+[13.452154] (-) TimerEvent: {}
+[13.552491] (-) TimerEvent: {}
+[13.652839] (-) TimerEvent: {}
+[13.753175] (-) TimerEvent: {}
+[13.853506] (-) TimerEvent: {}
+[13.953862] (-) TimerEvent: {}
+[14.054201] (-) TimerEvent: {}
+[14.154547] (-) TimerEvent: {}
+[14.254880] (-) TimerEvent: {}
+[14.355228] (-) TimerEvent: {}
+[14.462295] (-) TimerEvent: {}
+[14.562683] (-) TimerEvent: {}
+[14.663014] (-) TimerEvent: {}
+[14.763350] (-) TimerEvent: {}
+[14.863696] (-) TimerEvent: {}
+[14.964030] (-) TimerEvent: {}
+[15.064359] (-) TimerEvent: {}
+[15.164728] (-) TimerEvent: {}
+[15.265068] (-) TimerEvent: {}
+[15.365401] (-) TimerEvent: {}
+[15.465752] (-) TimerEvent: {}
+[15.566086] (-) TimerEvent: {}
+[15.666434] (-) TimerEvent: {}
+[15.766799] (-) TimerEvent: {}
+[15.867148] (-) TimerEvent: {}
+[15.967480] (-) TimerEvent: {}
+[16.067834] (-) TimerEvent: {}
+[16.168174] (-) TimerEvent: {}
+[16.268505] (-) TimerEvent: {}
+[16.368875] (-) TimerEvent: {}
+[16.469201] (-) TimerEvent: {}
+[16.569554] (-) TimerEvent: {}
+[16.669908] (-) TimerEvent: {}
+[16.770278] (-) TimerEvent: {}
+[16.870658] (-) TimerEvent: {}
+[16.971044] (-) TimerEvent: {}
+[17.071433] (-) TimerEvent: {}
+[17.171842] (-) TimerEvent: {}
+[17.272218] (-) TimerEvent: {}
+[17.372610] (-) TimerEvent: {}
+[17.472975] (-) TimerEvent: {}
+[17.573357] (-) TimerEvent: {}
+[17.673753] (-) TimerEvent: {}
+[17.774120] (-) TimerEvent: {}
+[17.874498] (-) TimerEvent: {}
+[17.974928] (-) TimerEvent: {}
+[18.075388] (-) TimerEvent: {}
+[18.175830] (-) TimerEvent: {}
+[18.276269] (-) TimerEvent: {}
+[18.376720] (-) TimerEvent: {}
+[18.477161] (-) TimerEvent: {}
+[18.577612] (-) TimerEvent: {}
+[18.678048] (-) TimerEvent: {}
+[18.778476] (-) TimerEvent: {}
+[18.878973] (-) TimerEvent: {}
+[18.979435] (-) TimerEvent: {}
+[19.079790] (-) TimerEvent: {}
+[19.180167] (-) TimerEvent: {}
+[19.280495] (-) TimerEvent: {}
+[19.298823] (jetcobot_ruckig_test) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable ruckig_trajectory_controller\x1b[0m\n'}
+[19.380628] (-) TimerEvent: {}
+[19.481132] (-) TimerEvent: {}
+[19.581744] (-) TimerEvent: {}
+[19.682257] (-) TimerEvent: {}
+[19.782755] (-) TimerEvent: {}
+[19.883237] (-) TimerEvent: {}
+[19.984040] (-) TimerEvent: {}
+[20.084912] (-) TimerEvent: {}
+[20.185340] (-) TimerEvent: {}
+[20.285961] (-) TimerEvent: {}
+[20.386291] (-) TimerEvent: {}
+[20.407361] (jetcobot_ruckig_test) StdoutLine: {'line': b'[100%] Built target ruckig_trajectory_controller\n'}
+[20.433770] (jetcobot_ruckig_test) CommandEnded: {'returncode': 0}
+[20.434570] (jetcobot_ruckig_test) JobProgress: {'identifier': 'jetcobot_ruckig_test', 'progress': 'install'}
+[20.453824] (jetcobot_ruckig_test) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/build/jetcobot_ruckig_test'], 'cwd': '/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/build/jetcobot_ruckig_test', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'jetcobot', 'SSH_CLIENT': '192.168.5.18 50958 22', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/jetcobot/ros2_ws/install/jetcobot_hardware/lib:/home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install/robocallee_fms/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/jetcobot', 'OLDPWD': '/home/jetcobot/ros2_ws', 'SSH_TTY': '/dev/pts/2', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1002/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/jetcobot/ros2_ws/install:/home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install:/home/jetcobot/jetcobot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'jetcobot', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '395', 'PATH': '/home/jetcobot/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1002', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '61', 'AMENT_PREFIX_PATH': '/home/jetcobot/ros2_ws/install/jetcobot_hardware:/home/jetcobot/ros2_ws/install/jetcobot_driver:/home/jetcobot/ros2_ws/install/jetcobot_control:/home/jetcobot/ros2_ws/install/jetcobot_description:/home/jetcobot/ros2_ws/install/jetcobot_ruckig_test:/home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install/robocallee_fms:/home/jetcobot/jetcobot_ws/install/jetcobot_ctrl:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/build/jetcobot_ruckig_test', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.5.18 50958 192.168.5.1 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/jetcobot/ros2_ws/install/jetcobot_driver/lib/python3.12/site-packages:/home/jetcobot/ros2_ws/install/jetcobot_control/lib/python3.12/site-packages:/home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install/robocallee_fms/lib/python3.12/site-packages:/home/jetcobot/jetcobot_ws/build/jetcobot_ctrl:/home/jetcobot/jetcobot_ws/install/jetcobot_ctrl/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/jetcobot/ros2_ws/install/jetcobot_hardware:/home/jetcobot/ros2_ws/install/jetcobot_description:/home/jetcobot/ros2_ws/install/jetcobot_ruckig_test:/home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install/robocallee_fms:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/jetcobot/ros2_ws/install/jetcobot_driver:/home/jetcobot/ros2_ws/install/jetcobot_control:/home/jetcobot/jetcobot_ws/install/jetcobot_ctrl:/opt/ros/jazzy'}), 'shell': False}
+[20.472474] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[20.472950] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/lib/jetcobot_ruckig_test/basic_test\n'}
+[20.474018] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/lib/jetcobot_ruckig_test/basic_test" to ""\n'}
+[20.474314] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/lib/jetcobot_ruckig_test/ruckig_trajectory_controller\n'}
+[20.486415] (-) TimerEvent: {}
+[20.488456] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/lib/jetcobot_ruckig_test/ruckig_trajectory_controller" to ""\n'}
+[20.488757] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/ament_index/resource_index/package_run_dependencies/jetcobot_ruckig_test\n'}
+[20.489073] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/ament_index/resource_index/parent_prefix_path/jetcobot_ruckig_test\n'}
+[20.489331] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/environment/ament_prefix_path.sh\n'}
+[20.489509] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/environment/ament_prefix_path.dsv\n'}
+[20.489714] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/environment/path.sh\n'}
+[20.489884] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/environment/path.dsv\n'}
+[20.490054] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/local_setup.bash\n'}
+[20.490519] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/local_setup.sh\n'}
+[20.490641] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/local_setup.zsh\n'}
+[20.490769] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/local_setup.dsv\n'}
+[20.490913] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/package.dsv\n'}
+[20.491149] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/ament_index/resource_index/packages/jetcobot_ruckig_test\n'}
+[20.491356] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/cmake/jetcobot_ruckig_testConfig.cmake\n'}
+[20.491491] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/cmake/jetcobot_ruckig_testConfig-version.cmake\n'}
+[20.491658] (jetcobot_ruckig_test) StdoutLine: {'line': b'-- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/package.xml\n'}
+[20.494714] (jetcobot_ruckig_test) CommandEnded: {'returncode': 0}
+[20.517280] (jetcobot_ruckig_test) JobEnded: {'identifier': 'jetcobot_ruckig_test', 'rc': 0}
+[20.518220] (-) EventReactorShutdown: {}

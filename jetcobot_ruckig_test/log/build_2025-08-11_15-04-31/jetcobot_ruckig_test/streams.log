@@ -1,0 +1,61 @@
+[0.036s] Invoking command in '/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/build/jetcobot_ruckig_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetcobot/ros2_ws/install/jetcobot_driver:/home/jetcobot/ros2_ws/install/jetcobot_control:/home/jetcobot/jetcobot_ws/install/jetcobot_ctrl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test -DCMAKE_INSTALL_PREFIX=/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test
+[0.159s] -- The C compiler identification is GNU 13.3.0
+[0.283s] -- The CXX compiler identification is GNU 13.3.0
+[0.319s] -- Detecting C compiler ABI info
+[0.503s] -- Detecting C compiler ABI info - done
+[0.517s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.517s] -- Detecting C compile features
+[0.518s] -- Detecting C compile features - done
+[0.535s] -- Detecting CXX compiler ABI info
+[0.741s] -- Detecting CXX compiler ABI info - done
+[0.759s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.759s] -- Detecting CXX compile features
+[0.759s] -- Detecting CXX compile features - done
+[0.768s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.100s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.373s] -- Found rclcpp: 28.1.10 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.471s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.502s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.537s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.575s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.720s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.728s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.903s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.938s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.978s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.106s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[2.196s] -- Found trajectory_msgs: 5.3.6 (/opt/ros/jazzy/share/trajectory_msgs/cmake)
+[2.381s] -- Configuring done (2.3s)
+[2.403s] -- Generating done (0.0s)
+[2.409s] -- Build files have been written to: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/build/jetcobot_ruckig_test
+[2.430s] Invoked command in '/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/build/jetcobot_ruckig_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetcobot/ros2_ws/install/jetcobot_driver:/home/jetcobot/ros2_ws/install/jetcobot_control:/home/jetcobot/jetcobot_ws/install/jetcobot_ctrl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test -DCMAKE_INSTALL_PREFIX=/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test
+[2.432s] Invoking command in '/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/build/jetcobot_ruckig_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetcobot/ros2_ws/install/jetcobot_driver:/home/jetcobot/ros2_ws/install/jetcobot_control:/home/jetcobot/jetcobot_ws/install/jetcobot_ctrl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/build/jetcobot_ruckig_test -- -j4 -l4
+[2.534s] [ 50%] [32mBuilding CXX object CMakeFiles/ruckig_trajectory_controller.dir/src/ruckig_trajectory_controller.cpp.o[0m
+[2.535s] [ 50%] [32mBuilding CXX object CMakeFiles/basic_test.dir/src/basic_test.cpp.o[0m
+[4.018s] [ 75%] [32m[1mLinking CXX executable basic_test[0m
+[4.204s] [ 75%] Built target basic_test
+[19.298s] [100%] [32m[1mLinking CXX executable ruckig_trajectory_controller[0m
+[20.407s] [100%] Built target ruckig_trajectory_controller
+[20.433s] Invoked command in '/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/build/jetcobot_ruckig_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetcobot/ros2_ws/install/jetcobot_driver:/home/jetcobot/ros2_ws/install/jetcobot_control:/home/jetcobot/jetcobot_ws/install/jetcobot_ctrl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/build/jetcobot_ruckig_test -- -j4 -l4
+[20.454s] Invoking command in '/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/build/jetcobot_ruckig_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetcobot/ros2_ws/install/jetcobot_driver:/home/jetcobot/ros2_ws/install/jetcobot_control:/home/jetcobot/jetcobot_ws/install/jetcobot_ctrl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/build/jetcobot_ruckig_test
+[20.472s] -- Install configuration: ""
+[20.472s] -- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/lib/jetcobot_ruckig_test/basic_test
+[20.473s] -- Set non-toolchain portion of runtime path of "/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/lib/jetcobot_ruckig_test/basic_test" to ""
+[20.473s] -- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/lib/jetcobot_ruckig_test/ruckig_trajectory_controller
+[20.488s] -- Set non-toolchain portion of runtime path of "/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/lib/jetcobot_ruckig_test/ruckig_trajectory_controller" to ""
+[20.488s] -- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/ament_index/resource_index/package_run_dependencies/jetcobot_ruckig_test
+[20.488s] -- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/ament_index/resource_index/parent_prefix_path/jetcobot_ruckig_test
+[20.488s] -- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/environment/ament_prefix_path.sh
+[20.489s] -- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/environment/ament_prefix_path.dsv
+[20.489s] -- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/environment/path.sh
+[20.489s] -- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/environment/path.dsv
+[20.489s] -- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/local_setup.bash
+[20.490s] -- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/local_setup.sh
+[20.490s] -- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/local_setup.zsh
+[20.490s] -- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/local_setup.dsv
+[20.490s] -- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/package.dsv
+[20.490s] -- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/ament_index/resource_index/packages/jetcobot_ruckig_test
+[20.490s] -- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/cmake/jetcobot_ruckig_testConfig.cmake
+[20.491s] -- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/cmake/jetcobot_ruckig_testConfig-version.cmake
+[20.491s] -- Installing: /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/install/jetcobot_ruckig_test/share/jetcobot_ruckig_test/package.xml
+[20.494s] Invoked command in '/home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/build/jetcobot_ruckig_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetcobot/ros2_ws/install/jetcobot_driver:/home/jetcobot/ros2_ws/install/jetcobot_control:/home/jetcobot/jetcobot_ws/install/jetcobot_ctrl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jetcobot/ros2_ws/src/jetcobot_ruckig_test/build/jetcobot_ruckig_test

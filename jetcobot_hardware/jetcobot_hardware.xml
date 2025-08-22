@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<library path="jetcobot_hardware">
+  <class name="jetcobot_hardware/JetCobotHardware"
+         type="jetcobot_hardware::JetCobotHardware"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>JetCobot hardware interface plugin for ros2_control</description>
+  </class>
+</library>

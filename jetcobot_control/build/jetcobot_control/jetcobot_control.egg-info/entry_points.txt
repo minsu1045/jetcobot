@@ -1,0 +1,4 @@
+[console_scripts]
+sync_plan = jetcobot_control.sync_plan:main
+sync_plan_arduino = jetcobot_control.sync_plan_arduino:main
+sync_plan_rdkx5 = jetcobot_control.sync_plan_rdkx5:main
